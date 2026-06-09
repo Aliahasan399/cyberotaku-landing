@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberOtaku — Anime & Collectibles</title>
+  <meta name="description" content="CyberOtaku: Premium anime merchandise, figures, and collectibles in a neon-lit cyberpunk marketplace.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== FIXED NAVIGATION ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">◆</span>
+        <span class="logo-text">CYBER<span class="accent">OTAKU</span></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#products" class="nav-link">Shop</a></li>
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#" class="cart-link" aria-label="Shopping cart">
+          <svg class="cart-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-overlay"></div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <p class="hero-badge">✦ New Season Collection</p>
+        <h1 class="hero-title">
+          Level Up Your<br>
+          <span class="gradient-text">Anime Stash</span>
+        </h1>
+        <p class="hero-desc">
+          Premium figures, limited-edition apparel, and rare collectibles — 
+          curated for true otaku culture. Neon nights await.
+        </p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary glow-btn">
+            Shop Now
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="#features" class="btn btn-outline">Explore</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item"><span class="stat-num">12K+</span><span class="stat-label">Products</span></div>
+          <div class="stat-item"><span class="stat-num">50K+</span><span class="stat-label">Happy Weebs</span></div>
+          <div class="stat-item"><span class="stat-num">4.9★</span><span class="stat-label">Rating</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-graphic">
+          <div class="graphic-glow"></div>
+          <div class="graphic-ring"></div>
+          <div class="graphic-inner">
+            <span class="graphic-emoji">🎌</span>
+          </div>
+          <div class="particle p1"></div>
+          <div class="particle p2"></div>
+          <div class="particle p3"></div>
+          <div class="particle p4"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS SECTION ===== -->
+  <section class="products section" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">✦ Trending Now</span>
+        <h2 class="section-title">Featured <span class="accent">Products</span></h2>
+        <p class="section-desc">Hand-picked collectibles lighting up the marketplace this week.</p>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <!-- Cards injected by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="contact">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">
+          <span class="logo-icon">◆</span>
+          <span class="logo-text">CYBER<span class="accent">OTAKU</span></span>
+        </a>
+        <p>Neon marketplace for the modern otaku. Quality collectibles, cyberpunk soul.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Discord">◆</a>
+          <a href="#" aria-label="Twitter">✕</a>
+          <a href="#" aria-label="Instagram">◈</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Shop</h4>
+        <a href="#">Figures</a>
+        <a href="#">Apparel</a>
+        <a href="#">Accessories</a>
+        <a href="#">Limited Drops</a>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <a href="#">FAQ</a>
+        <a href="#">Shipping</a>
+        <a href="#">Returns</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="footer-links">
+        <h4>Legal</h4>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Refund Policy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CyberOtaku. All rights reserved. Powered by ❤️ and ramen.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
