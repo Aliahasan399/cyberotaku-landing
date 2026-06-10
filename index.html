@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CyberOtaku — Anime & Collectibles</title>
-  <meta name="description" content="CyberOtaku: Premium anime merchandise, figures, and collectibles in a neon-lit cyberpunk marketplace.">
+  <title>CyberOtaku — Premium Anime Merch & Cyberpunk Collectibles</title>
+  <meta name="description" content="CyberOtaku: Premium anime merchandise, figures, apparel, and rare collectibles in a neon-lit cyberpunk marketplace. Shop limited drops now.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Orbitron:wght@600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -32,7 +35,7 @@
       </nav>
 
       <div class="nav-actions">
-        <a href="#" class="cart-link" aria-label="Shopping cart">
+        <a href="#" class="cart-link" id="cartToggle" aria-label="Toggle shopping cart">
           <svg class="cart-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
             <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
@@ -102,6 +105,36 @@
       </div>
     </div>
   </section>
+
+  <!-- ===== SHOPPING CART DRAWER ===== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer-header">
+      <h3 class="cart-drawer-title">
+        🛒 Cart
+        <span class="cart-drawer-title-count" id="cartDrawerCount">(0)</span>
+      </h3>
+      <button class="cart-drawer-close" id="cartDrawerClose" aria-label="Close cart drawer">✕</button>
+    </div>
+    <div class="cart-drawer-body" id="cartDrawerBody">
+      <div class="cart-drawer-empty">
+        <div class="cart-drawer-empty-icon">🛍️</div>
+        <p class="cart-drawer-empty-text">Your cart is empty.<br>Add some gear to get started.</p>
+      </div>
+    </div>
+    <div class="cart-drawer-footer">
+      <div class="cart-drawer-total">
+        <span class="cart-drawer-total-label">Total</span>
+        <span class="cart-drawer-total-price" id="cartDrawerTotal">$0.00</span>
+      </div>
+      <a href="#" class="btn btn-primary btn-checkout">
+        Checkout
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </a>
+    </div>
+  </aside>
 
   <!-- ===== FOOTER ===== -->
   <footer class="footer" id="contact">
